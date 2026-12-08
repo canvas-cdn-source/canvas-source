@@ -207,11 +207,11 @@ footer{background:#fff;border-top:1px solid var(--border);padding:42px clamp(20p
 //<![CDATA[
 (function () {
   var pageUrls = [
-    'https://cdn.jsdelivr.net/gh/canvas-cdn-source/learning-html@main/site.html',
-    'https://cdn.statically.io/gh/canvas-cdn-source/learning-html/main/site.html',
-    'https://raw.githack.com/canvas-cdn-source/learning-html/main/site.html',
-    'https://cdn.gitdelivr.in/gh/canvas-cdn-source/learning-html/main/site.html',
-    'https://github.ednovas.xyz/https://raw.githubusercontent.com/canvas-cdn-source/learning-html/main/site.html'
+    'https://cdn.jsdelivr.net/gh/canvas-cdn-source/learninghtml@main/site.html',
+    'https://cdn.statically.io/gh/canvas-cdn-source/learninghtml/main/site.html',
+    'https://raw.githack.com/canvas-cdn-source/learninghtml/main/site.html',
+    'https://cdn.gitdelivr.in/gh/canvas-cdn-source/learninghtml/main/site.html',
+    'https://github.ednovas.xyz/https://raw.githubusercontent.com/canvas-cdn-source/learninghtml/main/site.html'
   ];
 
   var repoUrls = [
